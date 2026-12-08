@@ -7,7 +7,7 @@ To control an electrical device remotely through a cloud platform using MQTT com
 # Hardware / Software Tools Required
 
 - Arduino UNO / ESP32 / ESP8266 Wi-Fi Module
-- USB Cable
+- USB Cable.
 - PC/Laptop
 - Arduino IDE
 - Wi-Fi Network
